@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 539e0ab62b156bc41a8d1cb5f9b9efb6, type: 3}
+  m_Name: Orc_SpikedVest
+  m_EditorClassIdentifier: Assembly-CSharp::SO_OrcSpikedVest
+  cardName: SpikedVest
+  cardDescription: Reflect incoming dmg
+  cardFrontTexture: {fileID: 2800000, guid: 39e030448b1bb164d8a3e18815cd13be, type: 3}
+  cardBackTexture: {fileID: 2800000, guid: fe2a2deff5e803f468807b9db128202b, type: 3}
+  cardType: 1
+  targetType: 2
+  isConsumable: 1

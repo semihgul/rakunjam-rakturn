@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adf270380d1b54343a34792a53bfd9bd, type: 3}
+  m_Name: Healer_Drain
+  m_EditorClassIdentifier: Assembly-CSharp::SO_HealerDrain
+  cardName: HealerDrain
+  cardDescription: 'Choose one target drain 1 health from it take it for yourself '
+  cardFrontTexture: {fileID: 2800000, guid: be80eca2f624f3d458534f3d2a3763f5, type: 3}
+  cardBackTexture: {fileID: 2800000, guid: eaae601ad1ff07549ae9e7c7a1796c45, type: 3}
+  cardType: 1
+  targetType: 0
+  isConsumable: 1

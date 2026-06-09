@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de31e01de2fb4bd4a9759e26be247e50, type: 3}
+  m_Name: Paladin_Sacrifice
+  m_EditorClassIdentifier: Assembly-CSharp::SO_PaladinSacrifice
+  cardName: 'Sacrifice '
+  cardDescription: Deal 1 damage to yourself and heal a target for 2 dmg
+  cardFrontTexture: {fileID: 2800000, guid: 3c00b7807d6f2e249af95ad7bbb4fb5d, type: 3}
+  cardBackTexture: {fileID: 2800000, guid: e56444217b6d70c4695188d132d22d1d, type: 3}
+  cardType: 2
+  targetType: 0
+  isConsumable: 1

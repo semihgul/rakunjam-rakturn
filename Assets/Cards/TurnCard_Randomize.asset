@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99d24b621644a874d85c5d50e62983a3, type: 3}
+  m_Name: TurnCard_Randomize
+  m_EditorClassIdentifier: Assembly-CSharp::SO_TurnCardRandomize
+  cardName: TurnAttack
+  cardDescription: Turn the attack target of the card
+  cardFrontTexture: {fileID: 2800000, guid: 59241ada0dc7b3d41bbb0d983646a47c, type: 3}
+  cardBackTexture: {fileID: 2800000, guid: 49cbca1dabd9dc64197e19eb0dbae853, type: 3}
+  cardType: 4
+  targetType: 0
+  isConsumable: 1

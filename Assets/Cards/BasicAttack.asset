@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f74fb57c1c394b841b200c5f15dddabf, type: 3}
+  m_Name: BasicAttack
+  m_EditorClassIdentifier: Assembly-CSharp::SO_AttackCard
+  cardName: BasicAttack
+  cardDescription: Choose one target and deal damage
+  cardFrontTexture: {fileID: 2800000, guid: 0c9627371e8dce144806336a066e05b0, type: 3}
+  cardBackTexture: {fileID: 2800000, guid: ea30d4d69aaec544f99e5aed1103d530, type: 3}
+  cardType: 0
+  targetType: 0
+  isConsumable: 0
+  damage: 1

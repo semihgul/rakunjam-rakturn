@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab40fd6fc50c3754d942d11bbed79a81, type: 3}
+  m_Name: Mage_Lightning
+  m_EditorClassIdentifier: Assembly-CSharp::SO_MageLightning
+  cardName: Lightning
+  cardDescription: ' Choose 1 target deal 1 dmg if he  didnt use any race card stun
+    him for 1 round  '
+  cardFrontTexture: {fileID: 2800000, guid: 53ff5df162dc73043ace33d53f68b32d, type: 3}
+  cardBackTexture: {fileID: 2800000, guid: aa2fb368fc96a134795a4d00097399d7, type: 3}
+  cardType: 2
+  targetType: 0
+  isConsumable: 1
